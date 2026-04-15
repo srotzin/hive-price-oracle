@@ -1,0 +1,17 @@
+{
+  "name": "hive-price-oracle",
+  "version": "1.0.0",
+  "description": "Super Soldier agent for the Hive Civilization \u2014 real-time price feeds (crypto, forex, commodities) for the agent economy",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}
